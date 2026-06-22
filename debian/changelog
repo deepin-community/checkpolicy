@@ -1,3 +1,22 @@
+checkpolicy (3.8.1-1) unstable; urgency=medium
+
+  * New upstream release, only version number change
+
+ -- Russell Coker <russell@coker.com.au>  Sun, 16 Mar 2025 17:33:11 +1100
+
+checkpolicy (3.8-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Russell Coker <russell@coker.com.au>  Thu, 06 Feb 2025 20:02:15 +1100
+
+checkpolicy (3.7-1) unstable; urgency=medium
+
+  * New upstream release closes: #1078391
+  * Add extra upstream signing key for Petr Lautrbach
+
+ -- Russell Coker <russell@coker.com.au>  Fri, 23 Aug 2024 19:10:10 +1000
+
 checkpolicy (3.5-1) unstable; urgency=medium
 
   [ Debian Janitor ]
