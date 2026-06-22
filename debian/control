@@ -10,7 +10,7 @@ Standards-Version: 4.6.2
 Build-Depends: bison,
                debhelper-compat (= 13),
                flex,
-               libsepol-dev (>= 3.5)
+               libsepol-dev (>= 3.8.1)
 Homepage: https://selinuxproject.org
 Rules-Requires-Root: no
 
